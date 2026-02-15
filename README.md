@@ -19,11 +19,11 @@ Descargar el fichero samconfig.toml desde la rama del entorno que se quiera lanz
 * Para `staging`:
 
 ```bash
-wget https://raw.githubusercontent.com/rubjmnz93/todo-list-aws/refs/heads/staging/samconfig.toml
+wget https://raw.githubusercontent.com/rubjmnz93/todo-list-aws-config/refs/heads/staging/samconfig.toml
 ```
 
 * Para `production`:
 
 ```bash
-wget https://raw.githubusercontent.com/rubjmnz93/todo-list-aws/refs/heads/production/samconfig.toml
+wget https://raw.githubusercontent.com/rubjmnz93/todo-list-aws-config/refs/heads/production/samconfig.toml
 ```
